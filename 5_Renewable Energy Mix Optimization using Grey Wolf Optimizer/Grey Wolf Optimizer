@@ -1,0 +1,8 @@
+Grey Wolf Optimizer (GWO): 
+ 
+The Grey Wolf Optimizer (GWO) algorithm is a swarm intelligence algorithm inspired by the social hierarchy and 
+hunting behavior of grey wolves. It mimics the leadership structure of alpha, beta, delta, and omega wolves and 
+their collaborative hunting strategies. The GWO algorithm uses these social hierarchies to model the 
+optimization process, where the alpha wolves guide the search process while beta and delta wolves assist in 
+refining the search direction. This algorithm is effective for continuous optimization problems and has 
+applications in engineering, data analysis, and machine learning. 
